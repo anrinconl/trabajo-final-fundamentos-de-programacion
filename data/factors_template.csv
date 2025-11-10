@@ -1,0 +1,5 @@
+name,min,center,max,unit
+pH,5.0,6.0,7.0,
+Temperatura,21.0,25.0,2.0,°C
+Oxigeno,10.0,20.0,30.0,%
+Sustrato,0.5,1.0,1.5,g/L
